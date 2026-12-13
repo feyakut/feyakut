@@ -1,6 +1,7 @@
 ## Hi! <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30">
 
 ai/ml/or researcher
+
 also studying industrial engineering at metu in ankara
 
 [![Linkedin Badge](https://img.shields.io/badge/-feyakut-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/feyakut/)](https://www.linkedin.com/in/feyakut/)
