@@ -1,4 +1,4 @@
-ai/ml/or researcher
+undergrad ai/ml/or researcher
 
 also studying industrial engineering at metu in ankara
 
